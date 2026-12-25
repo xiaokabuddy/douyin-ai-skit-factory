@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "episode_number": 3,
+    "title_zh": "《带薪拉屎大师》",
+    "title_en": "The Paid Restroom Grandmaster",
+    "aspect_ratio": "3:4",
+    "chekhov_gun": "扫地大爷递给两人满格 Wi-Fi 隔间钥匙时警告：这间时间流速不对，千万别蹲超 15 分钟！",
+    "series_callbacks": [
+      "验证跨赛道迁移：双傻毕业进写字楼变打工人，大壮嘴里仍保留「义父」口头禅并提一句“比当年高二8班还煎熬”"
+    ],
+    "bgm_cue": "100 BPM 都市复古 Funk 律动，00:09 拿到金钥匙瞬间推入；结尾 15 秒切燃爆热血日漫电吉他"
+  },
+  "characters": [
+    {
+      "id": "hou",
+      "name": "瘦猴（工位打工人版）",
+      "role": "被改14版PPT的社畜（主角A）",
+      "visual_anchor": "Lean young Chinese office worker wearing rumpled light-blue dress shirt, loosened navy tie, employee lanyard badge, dark tired eye bags, backwards cap tucked into belt, PS2 retro 3D style",
+      "voice_anchor": "Crisp witty young American male voice, exhausted office sarcasm"
+    },
+    {
+      "id": "zhuang",
+      "name": "大壮（摸鱼达人版）",
+      "role": "带充电宝进厕所的摸鱼王（主角B）",
+      "visual_anchor": "Muscular tall tan-skinned GTA-style office guy wearing tight maroon polo shirt stretched over biceps, lanyard badge, carrying giant power bank and iced milk tea, expressive grin",
+      "voice_anchor": "Deep loud energetic African-American GTA-style male voice, dramatic panic screaming"
+    },
+    {
+      "id": "janitor",
+      "name": "物业扫地僧",
+      "role": "反差神秘高人（配角）",
+      "visual_anchor": "Bald scruffy older Chinese janitor in dark-blue security/maintenance uniform and plastic slippers, holding a mop in one hand and a glowing golden restroom key in the other, wise kung-fu master aura",
+      "voice_anchor": "Raspy mystical kung-fu grandmaster voice"
+    },
+    {
+      "id": "boss_mgr",
+      "name": "抠门老板",
+      "role": "职场突发变量（配角）",
+      "visual_anchor": "Slick balding corporate boss in shiny grey suit holding a stack of crisp red bonus envelopes and a megaphone",
+      "voice_anchor": "Fast nasal hyper corporate manager voice"
+    }
+  ],
+  "locations": [
+    {
+      "id": "office",
+      "name": "复古写字楼工位与洗手间走廊",
+      "visual_anchor": "Early-2000s fluorescent-lit Chinese corporate cubicle office with beige CRT monitors, stacks of paper folders, and tiled restroom hallway with glowing green EXIT sign"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "beat": "冷开场·职场痛点+扫地僧亮神器",
+      "duration_sec": 5.0,
+      "hook_type": "workplace_pain_cameo",
+      "style_mode": "ps2_gta",
+      "location": "office",
+      "cast": ["hou", "janitor"],
+      "speaker": "janitor",
+      "camera": "Close-up of gleaming golden key held above mop bucket under glowing restroom sign",
+      "action_zh": "瘦猴改完第14版PPT灵魂出窍，拖地大爷在厕所门口神秘亮出满格Wi-Fi隐藏隔间金钥匙",
+      "visual_prompt_en": "Exhausted young office worker with dark eye bags stares in awe as a scruffy kung-fu-master janitor in slippers holds up a glowing golden key beside a mop bucket",
+      "dialogue_zh": "三楼隐藏单间，满格信号，绝不超十五分钟！",
+      "dialogue_en": "Secret VIP stall. Full Wi-Fi. Fifteen minutes max!",
+      "emotion_tone": "solemn mystical warning",
+      "sfx_en": "gong shimmer, mop squelch, groovy funk beat drops"
+    },
+    {
+      "id": "S02",
+      "beat": "大壮抢先开冲+立Flag",
+      "duration_sec": 5.0,
+      "style_mode": "ps2_gta",
+      "location": "office",
+      "cast": ["zhuang", "hou"],
+      "speaker": "zhuang",
+      "camera": "Medium shot as muscular coworker snatches key carrying massive power bank and milk tea",
+      "action_zh": "大壮一把夺过钥匙，左手充电宝右手奶茶，狂喜喊出招牌台词冲进隔间反锁",
+      "visual_prompt_en": "Muscular coworker in tight maroon polo snatches the golden key while clutching a giant power bank and boba tea, shouting joyfully as he sprints into the restroom stall",
+      "dialogue_zh": "义父！比高二8班还爽，这把归我！",
+      "dialogue_en": "Godfather! Way better than high school! Dibs!",
+      "emotion_tone": "ecstatic triumphant",
+      "sfx_en": "door slam and metallic lock clank"
+    },
+    {
+      "id": "S03",
+      "beat": "突发变量·老板现场点名发年终奖",
+      "duration_sec": 5.0,
+      "style_mode": "ps2_gta",
+      "location": "office",
+      "cast": ["boss_mgr", "hou"],
+      "speaker": "boss_mgr",
+      "camera": "Medium wide shot of boss waving thick red envelopes through megaphone in cubicle aisle",
+      "action_zh": "才过十分钟，老板突然拎着一沓厚红包拿着大喇叭宣布：提前发年终奖，点名不在工位视作自动放弃",
+      "visual_prompt_en": "Corporate boss marches down the office aisle waving thick red cash envelopes and shouting into a megaphone while workers cheer and scramble to their desks",
+      "dialogue_zh": "现在点名发现金红包！不在工位算自动放弃！",
+      "dialogue_en": "Cash bonus roll call! Missing means forfeit!",
+      "emotion_tone": "manic corporate bark",
+      "sfx_en": "megaphone screech, office chairs sliding frantically"
+    },
+    {
+      "id": "S04",
+      "beat": "信息差冲突·门外砸门救兄弟",
+      "duration_sec": 4.5,
+      "style_mode": "ps2_gta",
+      "location": "office",
+      "cast": ["hou"],
+      "speaker": "hou",
+      "camera": "Tight medium shot of lean coworker pounding furiously on locked wooden stall door",
+      "action_zh": "瘦猴冲进洗手间疯狂拍打隔间门，大喊快出来领红包，剩最后三分钟",
+      "visual_prompt_en": "Panicked lean office worker pounds both fists furiously against the locked VIP restroom stall door while glancing back down the hallway",
+      "dialogue_zh": "兄弟快开门！老板现场点名发红包啦！",
+      "dialogue_en": "Bro open up! Boss is handing out cash!",
+      "emotion_tone": "urgent breathless yelling",
+      "sfx_en": "frantic door banging"
+    },
+    {
+      "id": "S05",
+      "beat": "误会升级·隔间内死活不信还飙戏",
+      "duration_sec": 5.0,
+      "style_mode": "ps2_gta",
+      "location": "office",
+      "cast": ["zhuang"],
+      "speaker": "zhuang",
+      "camera": "Inside stall low-angle close-up, glowing phone screen illuminating smug suspicious face",
+      "action_zh": "隔间内大壮以为又是瘦猴联合老板钓鱼抓摸鱼，戴起眼镜捏着嗓子假装没人",
+      "visual_prompt_en": "Inside the dim restroom stall, muscular guy scrolling his phone smirks suspiciously, pinching his nose to fake a robotic voice at the door",
+      "dialogue_zh": "少骗我！您拨打的员工正在开会，嘟——",
+      "dialogue_en": "Nice try! This employee is in a meeting, beep!",
+      "emotion_tone": "smug fake robot voice",
+      "sfx_en": "fake phone beep, scrolling swipe sound"
+    },
+    {
+      "id": "S06",
+      "beat": "伏笔回收·15分钟一到感应灯全灭",
+      "duration_sec": 4.5,
+      "style_mode": "ps2_gta",
+      "location": "office",
+      "cast": ["zhuang"],
+      "speaker": "zhuang",
+      "camera": "Dramatic overhead shot as ceiling light clicks off into darkness and legs turn stiff",
+      "action_zh": "十五分钟一到，感应灯咔嚓全黑，老板点到大壮名字最后倒数三秒，大壮一激灵想站却发现双腿全麻",
+      "visual_prompt_en": "Restroom sensor light suddenly shuts off plunging the stall into eerie green glow; muscular guy tries to jump up hearing his name on the megaphone outside, only to wobble in sheer horror",
+      "dialogue_zh": "卧槽真发钱啊？！完蛋我双腿没知觉了！",
+      "dialogue_en": "Wait it's real?! Bro my legs are dead!",
+      "emotion_tone": "pure existential terror",
+      "sfx_en": "light switch click, loud automatic flush roar"
+    },
+    {
+      "id": "S07",
+      "beat": "风格突变·3D爆燃切2D热血日漫闪电腿麻",
+      "duration_sec": 5.5,
+      "style_mode": "manga_2d",
+      "location": "office",
+      "cast": ["zhuang", "hou"],
+      "speaker": "zhuang",
+      "camera": "Hyper-kinetic 2D anime action pan bursting straight through the stall door into office hallway",
+      "action_zh": "画面骤切2D热血日漫手绘风，大壮双腿缠满紫色麻木闪电锯齿线，如僵尸直挺挺弹射撞飞隔间门狂飙冲刺",
+      "visual_prompt_en": "Explosive shift into dramatic 2D Japanese action manga animation with crackling purple static lightning wrapped around stiff numb legs, muscular worker bursts straight through the restroom door gliding forward like a stiff superhero missile",
+      "dialogue_zh": "三千块红包！谁也别想拦着我！！",
+      "dialogue_en": "Nobody takes my bonus! Full throttle!!",
+      "emotion_tone": "anime battle roar",
+      "sfx_en": "electric crackle, wooden door blast, blazing rock guitar riff"
+    },
+    {
+      "id": "S08",
+      "beat": "体操劈叉神接红包+终极扎心反转",
+      "duration_sec": 5.5,
+      "style_mode": "manga_2d",
+      "location": "office",
+      "cast": ["zhuang", "boss_mgr", "hou"],
+      "speaker": "boss_mgr",
+      "camera": "Slow-motion 2D anime glide ending in dramatic split-leg catch, snap zoom onto opened voucher",
+      "action_zh": "大壮滑跪劈叉稳稳接住老板甩出的红信封，全员鼓掌；撕开一看里面是一张《恭喜获周六免费团建券》，全员定格漫画石化脸",
+      "visual_prompt_en": "In 2D anime slow motion, muscular worker slides into a heroic gymnastics split catching the red envelope mid-air; snap close-up reveals a white coupon reading FREE SATURDAY TEAM-BUILDING PASS as everyone freezes in black-and-white horrified manga sketch faces",
+      "dialogue_zh": "恭喜！明天周六免费户外徒步团建券！",
+      "dialogue_en": "Congrats! Free Saturday hiking team-building pass!",
+      "emotion_tone": "cheerful corporate villain",
+      "sfx_en": "triumphant fanfare crashing into flat sad trombone, hard cut"
+    }
+  ],
+  "publish_kit": {
+    "cover_frame_tip": "截取 S01 穿拖鞋扫地僧举金钥匙特写，或 S07 日漫紫色闪电麻木腿弹射冲出厕所门一帧",
+    "cover_headline": "公司隐藏满格信号隔间",
+    "cover_subline": "千万别蹲超 15 分钟！",
+    "douyin_caption": "在公司摸鱼腿蹲麻过的打工人集合，感谢我的{粉丝数}位看官老爷",
+    "hashtags": ["#打工人", "#职场搞笑", "#AI动画", "#AI短剧", "#AI创作浪潮计划"],
+    "pinned_comment": "你们公司厕所信号最差到什么程度？有没有防摸鱼屏蔽器？"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "episode_number": 2,
+    "title_zh": "《黑网吧包夜大逃杀》",
+    "title_en": "Midnight Cyber Cafe Heist",
+    "aspect_ratio": "3:4",
+    "chekhov_gun": "黑网吧墨菲斯老板递卡时警告：半夜十二点前，千万别手贱按 F12 呼叫应急机关！",
+    "series_callbacks": [
+      "开场 00:05 回收第 1 集彩蛋：大壮抱怨瘦猴上次用西瓜冰爆老爸彩电害两人跪了一周键盘"
+    ],
+    "bgm_cue": "104 BPM 复古街头 Funk 节拍，00:08 掀开网吧破布门帘瞬间砸入；末尾切美漫电子鼓点"
+  },
+  "characters": [
+    {
+      "id": "hou",
+      "name": "瘦猴",
+      "role": "鬼点子策划者（主角A）",
+      "visual_anchor": "Lean Chinese teenage boy, backwards dark green baseball cap, faded 1990s white-and-blue school tracksuit jacket unzipped over white tee, retro white canvas sneakers, cheeky deadpan smirk",
+      "voice_anchor": "Crisp witty young American male voice, fast-talking deadpan mischief"
+    },
+    {
+      "id": "zhuang",
+      "name": "大壮",
+      "role": "憨憨筋肉受气包（主角B）",
+      "visual_anchor": "Muscular tall tan-skinned guy styled like early-2000s GTA protagonist, sleeveless crimson #11 basketball jersey, baggy grey gym shorts, white sweatband on wrist, wide expressive eyes",
+      "voice_anchor": "Deep loud energetic African-American GTA-style male voice, booming laugh and dramatic panic screams"
+    },
+    {
+      "id": "boss",
+      "name": "网吧墨菲斯",
+      "role": "高反差流行文化客串（配角）",
+      "visual_anchor": "Cool bald Black cyber-cafe owner styled like Morpheus wearing tiny rimless black sunglasses and long black leather trench coat, casually eating red braised instant noodles from a plastic bowl behind a cluttered counter",
+      "voice_anchor": "Deep philosophical booming movie-mentor voice"
+    },
+    {
+      "id": "dean",
+      "name": "教导主任",
+      "role": "常驻校园制裁者（配角）",
+      "visual_anchor": "Stern grey-haired Chinese high school dean with thick eyebrows, rectangular glasses, grey zip-up jacket with red and blue pens in pocket and metal keys jingling at waist",
+      "voice_anchor": "Strict thundering school-principal voice"
+    }
+  ],
+  "locations": [
+    {
+      "id": "netcafe",
+      "name": "2003年中式黑网吧",
+      "visual_anchor": "Dimly lit 2003 Chinese basement internet cafe, rows of beige bulky CRT monitors, tangled wires, plastic red stools, hazy warm neon glow, wall posters of retro games, instant noodle smell atmosphere"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "beat": "冷开场·反差客串+连载彩蛋",
+      "duration_sec": 5.0,
+      "hook_type": "pop_culture_cameo",
+      "style_mode": "ps2_gta",
+      "location": "netcafe",
+      "cast": ["hou", "zhuang"],
+      "speaker": "zhuang",
+      "camera": "Medium two-shot outside dark alley iron door with flickering neon sign",
+      "action_zh": "两人在黑网吧铁门外清点皱巴巴的零钱，大壮揉着膝盖咬牙切齿提上一集冰爆彩电的仇",
+      "visual_prompt_en": "Two teens stand outside a shady alley doorway counting crumpled small bills under a buzzing neon light, muscular boy in #11 jersey rubs his sore knees glaring at his cap-wearing friend",
+      "dialogue_zh": "上次冰爆你爸彩电，我跪了一礼拜键盘！",
+      "dialogue_en": "Your watermelon stunt cost my knees a week!",
+      "emotion_tone": "grumpy resentful",
+      "sfx_en": "buzzing neon tube, crumpled cash rustle"
+    },
+    {
+      "id": "S02",
+      "beat": "墨菲斯网管神级客串+埋枪",
+      "duration_sec": 5.5,
+      "hook_type": "chekhov_warning",
+      "style_mode": "ps2_gta",
+      "location": "netcafe",
+      "cast": ["boss", "hou", "zhuang"],
+      "speaker": "boss",
+      "camera": "Dramatic low-angle close-up over instant noodle steam onto rimless sunglasses",
+      "action_zh": "皮风衣墨镜网吧老板从康师傅泡面热气后缓缓起身，左右手递出两张神秘通宵卡并立下铁律",
+      "visual_prompt_en": "Cool trench-coat internet cafe owner in tiny rimless sunglasses rises solemnly behind a steaming cup of instant noodles, holding out two glowing plastic keycards in his palms like red and blue pills",
+      "dialogue_zh": "十块包夜。记住，千万别按键盘上的 F12！",
+      "dialogue_en": "Ten bucks all night. Never hit F12!",
+      "emotion_tone": "solemn ominous mentor",
+      "sfx_en": "deep bass movie boom, dramatic noodle slurp, funk beat drops"
+    },
+    {
+      "id": "S03",
+      "beat": "大壮偷偷准备网吧广播告白",
+      "duration_sec": 5.0,
+      "style_mode": "ps2_gta",
+      "location": "netcafe",
+      "cast": ["zhuang", "hou"],
+      "speaker": "zhuang",
+      "camera": "Medium shot seated at glowing beige CRT monitors wearing chunky foam headphones",
+      "action_zh": "大壮悄悄塞给耳机并得意炫耀，说花五块买通点歌台要给同班女生播情歌，自己先去买冰红茶",
+      "visual_prompt_en": "Muscular teen wearing chunky foam cyber-cafe headphones whispers proudly to his cap-wearing friend before jogging away to grab iced tea",
+      "dialogue_zh": "等下全网吧广播情歌表白，我去买瓶冰红茶！",
+      "dialogue_en": "Wait for my love song broadcast! Grabbing tea!",
+      "emotion_tone": "smug romantic",
+      "sfx_en": "plastic chair scrape, keyboard clatter"
+    },
+    {
+      "id": "S04",
+      "beat": "瘦猴使坏·偷梁换柱社死录音",
+      "duration_sec": 5.0,
+      "style_mode": "ps2_gta",
+      "location": "netcafe",
+      "cast": ["hou"],
+      "speaker": "hou",
+      "camera": "Evil smirk close-up switching USB track on beige desktop screen",
+      "action_zh": "瘦猴露出标志坏笑，把广播列表里深情情歌换成了大壮昨晚鬼哭狼嚎的跑调录音",
+      "visual_prompt_en": "Lean teen flashes a wicked sideways smirk, leans over to his friend's chunky beige monitor and drags an MP3 file named BRO_SINGING_DRUNK onto the cafe-wide intercom playlist",
+      "dialogue_zh": "深情情歌太素了，给你加点猛料！",
+      "dialogue_en": "Way too mild—let's play your shower solo!",
+      "emotion_tone": "wicked chuckle",
+      "sfx_en": "mouse double-click, mischievous giggle"
+    },
+    {
+      "id": "S05",
+      "beat": "危机突发·主任突击查黑网吧",
+      "duration_sec": 4.5,
+      "style_mode": "ps2_gta",
+      "location": "netcafe",
+      "cast": ["dean", "hou"],
+      "speaker": "dean",
+      "camera": "Dramatic doorway silhouette backlit by streetlamp, key ring jingling close-up",
+      "action_zh": "破布门帘被猛地一把掀开，教导主任手持强光手电筒杀到门口，全场网虫瞬间鸦雀无声",
+      "visual_prompt_en": "Strict grey-haired school dean rips open the heavy curtain at the cafe entrance shining a bright flashlight beam through the haze, keys jingling ominously at his hip",
+      "dialogue_zh": "都不许动！哪个班的通宵上网？！",
+      "dialogue_en": "Freeze! Which class is gaming all night?!",
+      "emotion_tone": "thundering authority",
+      "sfx_en": "curtain rip, flashlight click, gasps across room"
+    },
+    {
+      "id": "S06",
+      "beat": "信息差名场面·戴大耳机听不见",
+      "duration_sec": 5.5,
+      "style_mode": "ps2_gta",
+      "location": "netcafe",
+      "cast": ["zhuang", "dean"],
+      "speaker": "zhuang",
+      "camera": "Medium shot of blindfolded-by-music big guy holding iced tea walking straight toward dean",
+      "action_zh": "大壮戴着隔音大耳机完全没听见主任进门，还以为表白开始了，拿着冰红茶冲着背光人影单膝跪地",
+      "visual_prompt_en": "Oblivious muscular teen wearing huge headphones holds an iced tea bottle like a microphone and drops dramatically to one knee directly in front of the stunned school dean",
+      "dialogue_zh": "别躲了宝贝！听完这首歌就跟我处对象吧！",
+      "dialogue_en": "Listen up baby, be mine after this song!",
+      "emotion_tone": "passionately clueless",
+      "sfx_en": "loud screeching off-key howling audio blasts over speakers"
+    },
+    {
+      "id": "S07",
+      "beat": "主任懵逼+瘦猴绝望捂脸",
+      "duration_sec": 4.0,
+      "style_mode": "ps2_gta",
+      "location": "netcafe",
+      "cast": ["dean", "hou"],
+      "speaker": "hou",
+      "camera": "Quick whip-pan from dean's twitching eyebrow to lean teen slapping his own forehead under desk",
+      "action_zh": "大喇叭炸响大壮跑调鬼嚎，教导主任眼角抽搐，瘦猴钻在桌下急得狂喊别碰按键",
+      "visual_prompt_en": "School dean stares down in pure bewilderment as horribly off-key singing blasts from ceiling speakers; lean teen hides under desk frantically gesturing toward the glowing F12 key",
+      "dialogue_zh": "快趴下！别手贱碰那个 F12——",
+      "dialogue_en": "Get down! Do NOT touch F12—!",
+      "emotion_tone": "frantic whisper-scream",
+      "sfx_en": "awkward speaker feedback squeal"
+    },
+    {
+      "id": "S08",
+      "beat": "一巴掌拍碎机关·3D切美漫赛博分格",
+      "duration_sec": 5.5,
+      "style_mode": "cyber_comic",
+      "location": "netcafe",
+      "cast": ["zhuang", "boss"],
+      "speaker": "zhuang",
+      "camera": "Dynamic split comic-book panels zooming onto palm slamming glowing red F12 key",
+      "action_zh": "大壮猛抬头看见教导主任当场腿软，摔倒时一掌死死拍在 F12 上，画面瞬间炸裂切入美漫赛博分格",
+      "visual_prompt_en": "Terrified teen sees the dean, trips backward and slaps the glowing F12 key; screen shatters into bold comic-book split panels as mechanical gears roar beneath every computer desk",
+      "dialogue_zh": "救命啊！主任你听我解释！",
+      "dialogue_en": "Dean! I can explain—oops!!",
+      "emotion_tone": "high-pitched panic",
+      "sfx_en": "heavy mechanical klaxon, Transformers-style metallic shifting"
+    },
+    {
+      "id": "S09",
+      "beat": "全网吧一键变形·深夜奥数补习班",
+      "duration_sec": 5.5,
+      "style_mode": "cyber_comic",
+      "location": "netcafe",
+      "cast": ["boss", "hou", "zhuang", "dean"],
+      "speaker": "boss",
+      "camera": "Sweeping comic-book wide shot showing entire row of CRT desks flipping 180 degrees into study desks",
+      "action_zh": "墨菲斯老板戴上墨镜微笑推闸，整排电脑桌 180 度翻转藏入地底，秒变铺满《五年高考三年模拟》的深夜奥数自习室",
+      "visual_prompt_en": "Morpheus cafe owner smiles coolly as all 30 CRT computer desks mechanically flip 180 degrees underground, instantly revealing neatly stacked math textbooks, green study lamps, and a giant banner reading MIDNIGHT MATH CLUB",
+      "dialogue_zh": "欢迎来到，深夜冲刺补习班。",
+      "dialogue_en": "Welcome to midnight math cram school.",
+      "emotion_tone": "cool philosophical whisper",
+      "sfx_en": "hydraulic hiss, chorus of fake pencil scratching"
+    },
+    {
+      "id": "S10",
+      "beat": "终极反转神收尾",
+      "duration_sec": 5.0,
+      "style_mode": "cyber_comic",
+      "location": "netcafe",
+      "cast": ["dean", "zhuang", "hou"],
+      "speaker": "dean",
+      "camera": "Comic freeze-frame close-up of dean wiping proud tear while speaker still blasts howling love song",
+      "action_zh": "教导主任推眼镜感动落泪夸赞全员半夜苦读，唯独头顶广播还在公放大壮的魔性跑调表白，双傻满头大汗定格",
+      "visual_prompt_en": "School dean pushes up his glasses shedding a dramatic comic tear of pride while both teens freeze stiffly pretending to solve math equations as loud off-key singing still echoes from the ceiling horn",
+      "dialogue_zh": "好孩子！半夜听着歌都在刷奥数题！",
+      "dialogue_en": "Studying math at midnight! I'm moved!",
+      "emotion_tone": "deeply moved sobbing",
+      "sfx_en": "violin emotional swell interrupted by off-key vocal screech, hard cut"
+    }
+  ],
+  "publish_kit": {
+    "cover_frame_tip": "截取 S02 墨菲斯老板戴小墨镜吃泡面递通宵卡的高反差特写，或 S09 网吧变形奥数补习班漫画分格",
+    "cover_headline": "黑网吧通宵禁令",
+    "cover_subline": "千万别按 F12 键！",
+    "douyin_caption": "当年去黑网吧差点被教导主任抓包过的举手，感谢我的{粉丝数}位看官老爷",
+    "hashtags": ["#90后", "#黑网吧", "#搞笑", "#AI动画", "#AI创作浪潮计划"],
+    "pinned_comment": "你们以前在黑网吧躲查岗，老板都藏过什么离谱暗门？"
+  }
+}
